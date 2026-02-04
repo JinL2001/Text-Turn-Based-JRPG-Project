@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>水晶幻想：文字JRPG Demo</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="title">水晶幻想：文字JRPG</div>
+      <div class="meta">
+        <span id="playerName">无名者</span>
+        <span class="dot">·</span>
+        <span id="statusLine">HP -- / --</span>
+      </div>
+      <div class="actions">
+        <button id="btnNew">新游戏</button>
+        <button id="btnClear">清空日志</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="panel log">
+        <div class="panel-title">叙事 / 战斗日志</div>
+        <div id="log" class="log-view"></div>
+      </section>
+
+      <section class="panel right">
+        <div class="panel-title">操作</div>
+
+        <div class="block" id="storyBlock">
+          <div class="hint" id="nodeTitle">-</div>
+          <div class="input-row" id="inputRow" style="display:none;">
+            <input id="freeInput" placeholder="输入名字或文本..." />
+            <button id="btnSubmitInput">提交</button>
+          </div>
+          <div id="choices" class="choices"></div>
+        </div>
+
+        <div class="block" id="battleBlock" style="display:none;">
+          <div class="hint">战斗指令</div>
+          <div class="battle-status">
+            <div><b>敌人：</b><span id="enemyLine">--</span></div>
+            <div class="small" id="turnLine">--</div>
+          </div>
+
+          <div class="row">
+            <select id="skillSelect"></select>
+            <button id="btnUseSkill">使用技能</button>
+          </div>
+
+          <div class="row">
+            <select id="itemSelect"></select>
+            <button id="btnUseItem">使用道具</button>
+          </div>
+
+          <div class="row">
+            <button id="btnAuto">自动（LLM）</button>
+          </div>
+          <div class="small muted">* 自动按钮需要后端开启 LLM_PLAYER_AUTOPILOT=1</div>
+        </div>
+
+        <div class="block" id="npcBlock">
+          <div class="hint">与NPC对话（LLM）</div>
+          <div class="row">
+            <input id="npcName" placeholder="NPC 名字（比如 圣女伊琳娜）" />
+          </div>
+          <div class="row">
+            <input id="npcText" placeholder="你想说什么…" />
+            <button id="btnTalk">发送</button>
+          </div>
+          <div class="small muted">* NPC 只能“补充对话”，不会替代剧情节点的硬逻辑。</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "attack": {
+    "name": "普通攻击",
+    "type": "attack",
+    "cost": 0,
+    "cooldown": 0,
+    "power": 1.0,
+    "element": null,
+    "desc": "一记朴素的攻击。"
+  },
+  "guard": {
+    "name": "防御",
+    "type": "guard",
+    "cost": 0,
+    "cooldown": 0,
+    "power": 0.0,
+    "element": null,
+    "desc": "进入防御姿态，降低受到的伤害。"
+  },
+  "firebolt": {
+    "name": "火焰弹",
+    "type": "spell",
+    "cost": 3,
+    "cooldown": 2,
+    "power": 1.2,
+    "element": "fire",
+    "desc": "凝聚火焰投射，对敌造成火属性伤害。"
+  },
+  "shadow_bite": {
+    "name": "影噬",
+    "type": "spell",
+    "cost": 2,
+    "cooldown": 3,
+    "power": 1.1,
+    "element": "dark",
+    "desc": "黑影咬噬，造成暗属性伤害，可能降低对方防御。",
+    "status": {
+      "id": "weaken",
+      "chance": 0.25,
+      "turns": 2
+    }
+  },
+  "slime_splash": {
+    "name": "黏液喷溅",
+    "type": "attack",
+    "cost": 0,
+    "cooldown": 1,
+    "power": 0.9,
+    "element": "water",
+    "desc": "喷溅黏液，造成水属性伤害，可能减速。",
+    "status": {
+      "id": "slow",
+      "chance": 0.2,
+      "turns": 2
+    }
+  }
+}

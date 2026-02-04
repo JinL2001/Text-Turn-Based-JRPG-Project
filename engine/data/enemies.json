@@ -1,0 +1,44 @@
+{
+  "slime_basic": {
+    "name": "墨史莱姆",
+    "level": 1,
+    "stats": {
+      "hp": 28,
+      "att": 6,
+      "mag": 4,
+      "def": 2,
+      "spe": 4
+    },
+    "resistance": {
+      "fire": -0.2,
+      "water": 0.2,
+      "dark": 0.1,
+      "light": 0.0,
+      "earth": 0.0,
+      "wind": 0.0,
+      "thunder": 0.0
+    },
+    "skill_weights": [
+      {
+        "skill_id": "slime_splash",
+        "weight": 60
+      },
+      {
+        "skill_id": "attack",
+        "weight": 40
+      }
+    ],
+    "loot": [
+      {
+        "item_id": "potion",
+        "chance": 0.35
+      },
+      {
+        "item_id": "ether",
+        "chance": 0.2
+      }
+    ],
+    "xp": 12,
+    "gold": 8
+  }
+}

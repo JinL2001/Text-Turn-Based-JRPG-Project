@@ -1,0 +1,20 @@
+{
+  "potion": {
+    "name": "小回复药",
+    "type": "consumable",
+    "desc": "回复 15 点HP",
+    "effect": {
+      "heal": 15
+    },
+    "price": 20
+  },
+  "ether": {
+    "name": "微量以太",
+    "type": "consumable",
+    "desc": "回复 6 点精力",
+    "effect": {
+      "energy": 6
+    },
+    "price": 25
+  }
+}
