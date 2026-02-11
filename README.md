@@ -50,3 +50,4 @@ python app.py
 3. 把地图系统接上（你文档里有地图编码，可先做“节点地图”）
 4. 引入存档：把 session state 落盘到 `saves/`
 
+以上。
